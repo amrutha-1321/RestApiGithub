@@ -19,7 +19,7 @@ def _get_service() -> StudentService:
 
 
 @students_bp.route("", methods=["GET"])
-@jwt_required()
+#@jwt_required()
 def list_students():
     """List all students."""
     students = _get_service().list_students()
